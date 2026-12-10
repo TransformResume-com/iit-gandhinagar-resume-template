@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-gandhinagar-resume-template?ref=github)
 
-![IIT Gandhinagar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c0-4b75-77de-8def-824af945cc47/1796793897765.webp)
+![IIT Gandhinagar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c0-4b75-77de-8def-824af945cc47/1796793897765.webp)
 
 [Download the sample PDF](iit-gandhinagar-resume-template.pdf)
 
